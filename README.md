@@ -31,6 +31,12 @@ python3 qbo_validator.py statement_xero.csv
    - Exact required headers (`*Date`, `*Amount`).
    - Clean numeric amounts with zero blank dates.
 
+## Running Tests
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 ## License
 
 MIT
