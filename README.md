@@ -4,6 +4,9 @@ A zero-dependency Python CLI to validate **QuickBooks Web Connect (`.qbo` / OFX 
 
 > **Try it Free in Your Browser (100% Local, Zero Upload):** Need to convert Bank Statement PDFs (Chase, BofA, Wells Fargo, RBC, TD, Amex, HSBC, Wise, Mercury) to Excel, CSV, QuickBooks `.qbo`, or Xero CSV with automatic balance reconciliation — zero PDFs ever uploaded? Launch **[StatementSheet (`https://statements.hanzilla.co`)](https://statements.hanzilla.co)** · [Bank Statement PDF to QuickBooks (.QBO)](https://statements.hanzilla.co/convert/bank-statement-pdf-to-quickbooks-qbo) · [PDF to Xero CSV](https://statements.hanzilla.co/convert/bank-statement-pdf-to-xero) · [StatementSheet vs DocuClipper](https://statements.hanzilla.co/vs/docuclipper)
 
+> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[StatementSheet Free Demo](https://statements.hanzilla.co)** · **[One-Time Pack ($19, 50 statements, No Subscription)](https://buy.stripe.com/7sYdRb8U92s5dTC6GngQE00)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/4gMcN76M19UxcPy1m3gQE01)**.
+
 ## Quick Usage
 
 ```bash
