@@ -2,10 +2,8 @@
 
 A zero-dependency Python CLI to validate **QuickBooks Web Connect (`.qbo` / OFX SGML)** and **Xero Bank Statement CSV** files *before* importing them into QuickBooks Online, QuickBooks Desktop, or Xero — catching missing `<INTU.BID>` tags, duplicate `<FITID>`s, broken dates, and opening-to-closing balance discrepancies.
 
-> **Try it Free in Your Browser (100% Local, Zero Upload):** Need to convert Bank Statement PDFs (Chase, BofA, Wells Fargo, RBC, TD, Amex, HSBC, Wise, Mercury) to Excel, CSV, QuickBooks `.qbo`, or Xero CSV with automatic balance reconciliation — zero PDFs ever uploaded? Launch **[StatementSheet (`https://statements.hanzilla.co`)](https://statements.hanzilla.co)** · [Bank Statement PDF to QuickBooks (.QBO)](https://statements.hanzilla.co/convert/bank-statement-pdf-to-quickbooks-qbo) · [PDF to Xero CSV](https://statements.hanzilla.co/convert/bank-statement-pdf-to-xero) · [StatementSheet vs DocuClipper](https://statements.hanzilla.co/vs/docuclipper)
-
-> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
-> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[StatementSheet Free Demo](https://statements.hanzilla.co)** · **[Free 7-Day Firm Trial (No Card)](https://statements.hanzilla.co/?trial=1)** · **[One-Time Pack ($19, 50 statements, No Subscription)](https://buy.stripe.com/7sYdRb8U92s5dTC6GngQE00)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/4gMcN76M19UxcPy1m3gQE01)** · Use code **`FIRM20`** at checkout for **20% off**.
+> **Browser Workbench (100% Local, Zero PDF Upload):** Convert both digital and **scanned bank statement PDFs / photos** (via in-browser WASM OCR) into multi-sheet Excel, CSV, QuickBooks `.QBO`, or Xero CSV — with side-by-side PDF page verification, row-by-row running-balance mismatch checks, 1-click sign flip/merge, and **2 clean unwatermarked full-statement exports free**.
+> Launch **[StatementSheet (`https://statements.hanzilla.co`)](https://statements.hanzilla.co)** · [StatementSheet vs DocuClipper](https://statements.hanzilla.co/vs/docuclipper) · [Free 7-Day Firm Trial](https://statements.hanzilla.co/?trial=1) · [One-Time Pack ($19, 50 statements)](https://buy.stripe.com/7sYdRb8U92s5dTC6GngQE00) · [Firm Unlimited ($199/yr)](https://buy.stripe.com/4gMcN76M19UxcPy1m3gQE01) (code `FIRM20` for 20% off).
 
 ## Quick Usage
 
